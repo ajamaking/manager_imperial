@@ -1,0 +1,11 @@
+<b>🌐 Front End: zamonaviy veb-dasturlashga kirish</b>
+
+Saytlar yaratishni xohlaysizmi? Front End kursi orqali HTML, CSS va JavaScript asoslarini o‘rganasiz.
+
+🔹 <b>HTML/CSS</b> — veb-sahifalarning tuzilishi va dizayni.
+🔹 <b>JavaScript</b> — interaktivlik va foydalanuvchi bilan aloqani ta'minlash.
+🔹 <b>Amaliy loyiha</b> — o‘z veb-saytingizni yaratib, uni internetga joylaysiz.
+
+📅 <i>Boshlanish sanasi:</i> 15-may
+⏳ <i>Kurs davomiyligi:</i> 3 oy
+💰 <i>Narxi:</i> 300 000 so‘m/oyiga

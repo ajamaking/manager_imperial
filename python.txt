@@ -1,0 +1,20 @@
+<b>🐍 Boshlovchilar uchun Python</b>
+
+O‘yinlar, veb-saytlar yoki Telegram botlari yaratishni xohlaysizmi?
+Unda ushbu kurs aynan siz uchun!
+Kurs davomida siz quyidagilarni o‘rganasiz:
+
+🔹 <b>Dasturlash asoslari</b> — kod yozishning asosiy tamoyillarini tushunasiz.
+🔹 <b>Python tilining xususiyatlari</b> — sintaksis va imkoniyatlari bilan tanishasiz.
+🔹 <b>Telegram botlar yaratish</b> — Telegram API bilan ishlashni o‘rganasiz va foydali botlar yaratasiz.
+🔹 <b>Grafika bilan ishlash</b> — grafik kutubxonalar bilan ishlash asoslarini o‘zlashtirasiz va sodda 2D o‘yinlar yaratasiz.
+🔹 <b>Saytlar yaratish</b> — veb-dasturlash asoslari bilan tanishasiz va birinchi veb-saytingizni yaratasiz.
+
+🧑‍🏫 Ushbu kurs siz uchun agar:
+- Eng mashhur dasturlash tillaridan birini o‘zlashtirmoqchi bo‘lsangiz.
+- Botlar, o‘yinlar yoki saytlar yaratishga qiziqsangiz.
+- Dasturlashni noldan boshlamoqchi bo‘lsangiz.
+
+📅 <i>Boshlanish sanasi:</i> 15-aprel
+⏳ <i>Kurs davomiyligi:</i> 4 oy
+💰 <i>Narxi:</i> 300 000 so‘m/oyiga

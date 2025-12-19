@@ -1,0 +1,11 @@
+<b>🖥 Back End: server tarafdagi dasturlash</b>
+
+Saytlar faqat ko‘rinish emas — orqasida kuchli tizimlar turadi. Ushbu kurs orqali siz Python/Django orqali server tomon dasturlashni o‘rganasiz.
+
+🔹 <b>Python va Django</b> — funksional va xavfsiz veb-ilovalar yaratish.
+🔹 <b>Ma'lumotlar bazasi</b> — SQLite, PostgreSQL bilan ishlash.
+🔹 <b>API va autentifikatsiya</b> — real ilovalar uchun backend yaratish.
+
+📅 <i>Boshlanish sanasi:</i> 20-may
+⏳ <i>Kurs davomiyligi:</i> 4 oy
+💰 <i>Narxi:</i> 500 000 so‘m/oyiga
